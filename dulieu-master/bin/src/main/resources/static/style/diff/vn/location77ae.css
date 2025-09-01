@@ -1,0 +1,33 @@
+﻿.add-info:hover:after {content: "Theo dõi trận đấu"}
+.add-info2:hover:after {content: "Hủy theo dõi trận đấu"}
+.add-info-l:hover:after {content: "Theo dõi giải đấu"}
+.add-info-l2:hover:after {content: "Hủy theo dõi giải đấu"}
+.close-info:hover:after {content: "Xóa giải đấu này"}
+.hidden-info:hover:after {content: "Ẩn lại giải đấu này"}
+.display-info:hover:after {content: "Hiển thị giải đấu này"}
+.open_win:hover:after {content: "Ẩn cửa sổ nhắc nhở"}
+.close_win:hover:after {content: "Hiển thị cửa sổ nhắc nhở"}
+
+.odds-icon:hover:after {content: "So sánh tỷ lệ";}
+.odds-icon1x2:hover:after {content: "So sánh tỷ lệ";}
+.analyze-icon:hover:after {content: "Phân tích"}
+.matchdata-icon:hover:after,.closedata-icon:hover:after {content: "Dữ liệu"}
+.Detail-icon:hover:after {content: "Chi tiết";}
+.threeinone-icon:hover:after {content: "3in1";}
+.x12-icon:hover:after {content: "1x2";}
+.Detail-basketball-icon:hover:after {content: "Chi tiết";}
+.matchdata-icon:hover:after,.closedata-icon:hover:after {content: "Dữ liệu"}
+
+
+.fx-guest .fx-tb-b {
+    left: -80px;
+}
+.fx-tb-b li b, .fx-tb-b h4 {
+    width: 120px;
+}
+.popup-container .popup-content {
+    border: 3px solid #397f19;
+}
+.fx-home .fx-tb-b { right: 40px; }
+#calendar select { margin: 5px 25px; }
+.dark .ya_news .blue { color: #397f19 }

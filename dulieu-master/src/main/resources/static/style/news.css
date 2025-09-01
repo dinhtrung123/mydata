@@ -1,0 +1,899 @@
+body {
+	padding: 0;
+	margin: 0;
+	font-size: 11px;
+	font-family: "Tahoma", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.nwLeft {
+	background-color: #FFF;
+	padding: 0 10px 10px 10px;
+	border-radius: 0;
+	overflow: hidden;
+	border-radius: 4px;
+}
+
+.side-box {
+	background-color: #FFF;
+	margin-bottom: 10px;
+	padding: 0 10px 10px 10px;
+	border-radius: 4px;
+}
+
+.side-box .nobr {
+	border-bottom: none;
+	margin-bottom: 0
+}
+
+.newsdiv1 {
+	width: 400px;
+	float: left
+}
+
+.newsdiv2 {
+	width: 330px;
+	float: left;
+	margin-left: 6px;
+	margin-right: 6px
+}
+
+.newsdiv3 {
+	width: 250px;
+	float: right;
+}
+
+.rf a:link {
+	color: #0069b8
+}
+
+.rf a:hover {
+	color: #f30
+}
+
+.rf .yah {
+	clear: both;
+	line-height: 26px;
+	height: 26px;
+	padding-right: 8px;
+	padding-left: 8px;
+	border: 1px solid #6098d0;
+	color: #fff;
+	background-color: #6098d0;
+}
+
+.rf .yah a:hover, .yah a:visited, .yah a:link {
+	color: yellow;
+}
+
+.rf .yah a:link, .yah b {
+	float: left;
+}
+
+.newtitles {
+	background-image: url(../images/news_bg.gif);
+	line-height: 28px;
+	padding-left: 10px;
+	padding-right: 10px;
+	color: #fff;
+	font-size: 14px;
+	font-weight: bold
+}
+
+.r_more {
+	float: right
+}
+
+.r_more a {
+	color: #333;
+	font-size: 13px
+}
+
+.r_more a:visited {
+	color: #333;
+	font-size: 13px
+}
+
+.r_more a:hover {
+	color: #036
+}
+
+.news_con1 {
+	border-bottom: #d3d9e7 1px solid;
+	border-left: #d3d9e7 1px solid;
+	padding-bottom: 8px;
+	padding-left: 8px;
+	width: 382px;
+	padding-right: 8px;
+	margin-bottom: 6px;
+	border-top: #d3d9e7 1px solid;
+	border-right: #d3d9e7 1px solid;
+	padding-top: 8px
+}
+
+.news_con2 {
+	border-bottom: #d3d9e7 1px solid;
+	border-left: #d3d9e7 1px solid;
+	padding-bottom: 8px;
+	padding-left: 8px;
+	width: 312px;
+	padding-right: 8px;
+	margin-bottom: 6px;
+	border-top: #d3d9e7 1px solid;
+	border-right: #d3d9e7 1px solid;
+	padding-top: 8px
+}
+
+.news_con3 {
+	border-bottom: #d3d9e7 1px solid;
+	border-left: #d3d9e7 1px solid;
+	padding-bottom: 5px;
+	background-color: #f8fafc;
+	padding-left: 5px;
+	width: 183px;
+	padding-right: 5px;
+	margin-bottom: 6px;
+	border-top: #d3d9e7 1px solid;
+	border-right: #d3d9e7 1px solid;
+	padding-top: 2px
+}
+
+.snf {
+	width: 185px;
+	display: block;
+	float: left
+}
+
+.snf h3 {
+	font-size: 12px;
+	font-weight: bold
+}
+
+.snf img {
+	border-bottom: #eaeaea 1px solid;
+	border-left: #eaeaea 1px solid;
+	padding-bottom: 3px;
+	background-color: #fff;
+	padding-left: 3px;
+	padding-right: 3px;
+	margin-bottom: 3px;
+	clear: both;
+	border-top: #eaeaea 1px solid;
+	border-right: #eaeaea 1px solid;
+	padding-top: 3px
+}
+
+.sport_li {
+	padding-left: 4px
+}
+
+.sport_li li {
+	background-image: url(../images/po.gif);
+	line-height: 16px;
+	padding-left: 9px;
+	background-repeat: no-repeat;
+	background-position: left 7px
+}
+
+.sport_li li span {
+	float: right;
+	color: #999;
+}
+
+.r_h2 {
+	line-height: 26px;
+	color: #c30;
+	font-size: 14px;
+	font-weight: bold
+}
+
+.polltext {
+	border-bottom: #ddd 1px solid;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	padding-right: 4px;
+	display: block;
+	margin-bottom: 6px;
+	color: #6a8dc8;
+	font-weight: bold;
+	padding-top: 3px
+}
+
+.comnews {
+	color: #333;
+	font-size: 12px;
+	font-weight: bold
+}
+
+.comnewslist {
+	padding-bottom: 10px
+}
+
+.comnewslist li {
+	line-height: 120%;
+	color: #f60
+}
+
+.imgnews {
+	padding-bottom: 4px;
+	background-color: #2b4f84;
+	padding-left: 10px;
+	width: 360px;
+	padding-right: 10px;
+	color: #fff;
+	padding-top: 3px
+}
+
+.imgnews h2 a {
+	color: #fff;
+	font-size: 24px;
+	font-weight: bold
+}
+
+.imgnews p a, .imgnews p a:visited {
+	color: #fff;
+	margin-right: 6px;
+	text-decoration: underline
+}
+
+.imgnews p a:hover {
+	color: #ff0;
+	text-decoration: none
+}
+
+.le_s {
+	
+}
+
+.le_s li {
+	float: left
+}
+
+.le_s li a, .le_s li a:visited {
+	text-align: center;
+	width: 72px;
+	display: block;
+	height: 28px;
+	color: #fff;
+	font-size: 12px;
+	font-weight: bold;
+	margin-right: 2px;
+	padding-top: 4px
+}
+
+.ons a, .ons a:visited, .ons a:hover {
+	background-image: url(../images/redimg.html);
+	text-decoration: none
+}
+
+.offs a, .offs a:visited, .offs a:hover {
+	background-image: url(../images/redimg2.html);
+	text-decoration: none
+}
+
+.fantasynews {
+	clear: both
+}
+
+.fantasynews h2 {
+	font-size: 16px;
+	font-weight: bold
+}
+
+.pbtn {
+	background-image: url(../images/tbtn.html);
+	border-right-width: 0px;
+	width: 56px;
+	border-top-width: 0px;
+	border-bottom-width: 0px;
+	height: 23px;
+	color: #5c8fc2;
+	border-left-width: 0px
+}
+
+.stss {
+	width: 355px;
+	float: left;
+	overflow: hidden;
+}
+
+.news_con4 {
+	border-bottom: #d3d9e7 1px solid;
+	border-left: #d3d9e7 1px solid;
+	width: 345px;
+	margin-bottom: 6px;
+	border-top: #d3d9e7 1px solid;
+	border-right: #d3d9e7 1px solid;
+	padding: 8px 0px 8px 8px;
+}
+
+.news_con5 {
+	border-bottom: #d3d9e7 1px solid;
+	border-left: #d3d9e7 1px solid;
+	margin-bottom: 6px;
+	border-top: #d3d9e7 1px solid;
+	border-right: #d3d9e7 1px solid;
+	padding: 8px;
+}
+
+.it {
+	margin-left: 6px
+}
+
+.litab21 {
+	background-color: #efefef
+}
+
+.news_con31 {
+	margin-bottom: 6px;
+}
+
+.news_con32 {
+	background-color: #f8fafc;
+	margin-bottom: 6px;
+	border-right: 1px solid #d3d9e7;
+	border-bottom: 1px solid #d3d9e7;
+	border-left: 1px solid #d3d9e7;
+}
+
+.r_h21 {
+	line-height: 35px;
+	font-weight: bold;
+	color: #212121;
+	display: block;
+	font-size: 14px;
+	border-bottom: 1px solid #e5e5e5;
+	margin-bottom: 10px
+}
+
+.wap2 {
+	position: absolute;
+	color: #ff0;
+	font-size: 12px;
+	top: 37px;
+	left: 818px
+}
+
+.ya_news {
+	padding: 10px;
+	clear: both;
+}
+
+.ya_news h1 {
+	text-align: center;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+.ya_news .cc_news {
+	font-size: 12px;
+	line-height: 22px;
+	text-indent: 20px;
+	padding: 10px;
+}
+
+.ya_news .cc_news img {
+	display: block;
+	margin: 0 auto;
+}
+
+.ya_news .sstitle {
+	border-bottom-width: 1px;
+	border-bottom-style: dashed;
+	border-bottom-color: #c6c6c6;
+	margin-bottom: 10px;
+	padding-top: 10px;
+	text-align: center;
+	padding-bottom: 5px;
+	color: #999;
+}
+
+.dlinks a, .dlinks a:visited {
+	text-decoration: underline;
+}
+
+#news_menu {
+	background-image: url(../images/tti.html);
+	background-repeat: repeat-x;
+	clear: both;
+	height: 30px;
+	width: 808px;
+	line-height: 30px;
+	margin-bottom: 6px;
+	padding-left: 130px;
+	color: #9cbbdc;
+}
+
+#news_menu a, #news_menu a:visited {
+	font-weight: bold;
+	color: #fff;
+	font-size: 12px;
+	padding-right: 8px;
+	padding-left: 8px;
+}
+
+.divlist {
+	clear: both;
+	height: 15px;
+	margin-bottom: 14px;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #abbfda;
+}
+
+.cut li {
+	width: 185px;
+	height: 18px;
+	line-height: 18px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.newscut li {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+#AspNetPager1 {
+	width: 716px;
+	float: left;
+	margin-top: 20px;
+	margin-bottom: 5px;
+}
+
+.AspNetPager a, .AspNetPager .currentPage {
+	padding: 5px 8px;
+	background: #FFF;
+	border: 1px solid #CAE0F7;
+}
+
+.AspNetPager span.currentPage {
+	background: #0069B8;
+	color: #FFF;
+}
+
+.besideNews {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.hotTagTitle {
+	font-weight: bold;
+}
+
+.hotTags {
+	color: #C00;
+	background: #FFFFDF;
+	line-height: 24px;
+	border: 1px solid #CCC;
+	margin-bottom: 5px;
+	padding-right: 5px;
+	padding-left: 5px;
+}
+
+.hotTags a {
+	color: #0069b8;
+	font-weight: bold;
+}
+
+.sport_li .rLi {
+	line-height: 22px;
+	white-space: nowrap;
+	height: 22px;
+	overflow: hidden;
+	width: 198px;
+	text-overflow: ellipsis;
+}
+
+/*Live score*/
+#liveScore li {
+	clear: both;
+	padding: 6px 0;
+	overflow: hidden;
+	border-bottom: 1px solid #e5e5e5;
+}
+
+#liveScore li:hover {
+	background-color: #f9f9f9
+}
+
+#liveScore li:last-child {
+	margin: 0;
+}
+
+#liveScore li .data {
+	width: 100%;
+	float: left;
+	line-height: 16px;
+	color: #666;
+}
+
+#liveScore li .data div {
+	width: 71px;
+	float: left;
+	text-align: center;
+}
+
+#liveScore li .data div.p1 {
+	width: 34%;
+}
+
+#liveScore li .source {
+	line-height: 45px;
+	text-align: center;
+	font-size: 20px;
+	color: #C30;
+}
+
+#liveScore li:hover, #liveScore li.hover {
+	
+}
+
+#liveScore li .ls_info {
+	height: 45px;
+	text-align: center;
+}
+
+#liveScore li .name {
+	line-height: 20px;
+	text-align: center;
+	width: 71px;
+	padding-right: 3px;
+	padding-left: 3px;
+	font-weight: normal;
+	font-family: tahoma;
+}
+
+#liveScore li .name span {
+	padding-left: 2px;
+	padding-right: 2px;
+	font-family: "宋体", tahoma;
+}
+
+#liveScore li .img .name {
+	display: block;
+	white-space: nowrap;
+	overflow: hidden;
+	width: 68px;
+	text-overflow: ellipsis;
+	line-height: normal;
+}
+
+#liveScore li .red {
+	color: #F00;
+	font-weight: normal;
+}
+
+#liveScore li .green {
+	color: #3C0;
+	font-weight: normal;
+}
+
+#liveScore li .state {
+	line-height: 22px;
+	text-align: center;
+	padding-top: 10px;
+	display: block;
+}
+
+#liveScore li .startime {
+	padding-top: 15px;
+	display: block;
+}
+
+#liveScore li .img {
+	overflow: hidden;
+	text-align: center;
+	padding: 1px;
+}
+
+#liveScore li .content {
+	width: 71px;
+	float: left;
+	margin-bottom: 0px;
+}
+
+#liveScore li .home, #liveScore li .guest {
+	float: left;
+	overflow: hidden;
+	padding-top: 0px;
+}
+
+#liveScoreBox {
+	clear: both;
+	overflow: hidden;
+	padding: 5px;
+	width: auto;
+	text-align: center;
+	background: #efefef;
+}
+
+#liveScoreBox a {
+	line-height: 25px;
+	height: 25px;
+	color: #333;
+	width: 30%;
+	margin: 0 2px;
+	border-radius: 3px;
+	display: block;
+	text-align: center;
+	float: left;
+	text-decoration: none;
+	border: solid 1px #ccc;
+	background: #FFF;
+}
+
+#liveScoreBox a:hover {
+	color: #F00;
+}
+
+.ls_score {
+	display: block;
+	padding-top: 20px;
+	color: red;
+	font-size: 18px;
+	padding-top: 24px;
+	text-align: center;
+}
+
+/*new*/
+.r_li li {
+	background-image: url(../images/po.gif);
+	line-height: 16px;
+	padding-left: 9px;
+	background-repeat: no-repeat;
+	background-position: left 7px;
+	width: 200px;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.nwLeft {
+	width: 780px;
+	float: left;
+}
+
+/* #newsList{border:solid 1px #ccc;padding:5px; width:704px; margin-top:5px;} */
+#newsList {
+	padding: 0 5px
+}
+
+#newsList li {
+	display: block;
+	overflow: hidden;
+	border-bottom: solid 1px #e5e5e5;
+	padding: 15px 0;
+	box-sizing: border-box;
+	position: relative;
+}
+
+#newsList li .left {
+	float: left;
+	width: 600px;
+}
+
+#newsList li .img {
+	float: right;
+	width: 136px;
+	height: 76px;
+}
+
+#newsList li .img img {
+	width: 100%;
+	height: 100%;
+}
+
+#newsList li .title {
+	line-height: 20px;
+	height: 20px;
+	width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+#newsList li .title>span {
+	display: block;
+	float: left;
+	width: 10%;
+	text-align: center;
+	box-sizing: border-box;
+	line-height: 13px;
+	border-radius: 3px;
+	height: 19px;
+}
+
+#newsList li .title a {
+	font-weight: bold;
+	font-size: 16px;
+	box-sizing: border-box;
+	width: 90%;
+	white-space: nowrap;
+	height: 20px;
+	display: block;
+	line-height: 20px;
+	float: left;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+#newsList li.noscl .title>span {
+	display: none;
+}
+
+#newsList li.noscl .title a {
+	width: 100%;
+	padding: 0;
+}
+
+#newsList li .discriptction {
+	color: #929292;
+	line-height: 20px;
+	height: 40px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+#newsList li .discriptction a {
+	color: #166cbf;
+	text-decoration-line: underline;
+}
+
+#newsList li .info {
+	position: absolute;
+	bottom: 8px;
+	line-height: 20px;
+	width: 530px;
+}
+
+#newsList li .info a {
+	color: #0069b8;
+}
+
+#newsList li .gn {
+	color: #fff;
+	padding: 3px;
+}
+
+#newsList .readcount {
+	float: right;
+	color: #9c9c9c;
+	font-weight: normal;
+	font-size: 12px;
+	width: auto;
+	height: 20px;
+	padding: 0px 0px 0px 26px;
+	line-height: 20px;
+	background: url(../images/eye.html) no-repeat left center;
+}
+
+#downLoadData {
+	margin-top: 10px;
+	margin-right: 5px;
+	border: solid #ccc 1px;
+	font-size: 14px;
+	line-height: 30px;
+	text-align: center;
+	cursor: pointer;
+}
+
+#downLoadData:hover {
+	background: #fffcde;
+}
+
+.nwTool {
+	margin: 0px 5px 0 0;
+	background: #6098d0;
+	overflow: hidden;
+	padding: 4px;
+	border-radius: 2px;
+}
+
+.nwTool select {
+	padding: 3px;
+	border-radius: 4px;
+	border: none;
+}
+
+.nwTool .menu {
+	width: 620px;
+	float: right;
+	padding: 0 0 0 5px;
+}
+
+.nwTool .menu span {
+	/* background: #fff; */
+	color: #fff;
+	cursor: pointer;
+	display: block;
+	box-sizing: border-box;
+	padding: 0 8px;
+	margin-right: 5px;
+	border-radius: 4px;
+	font-size: 12px;
+	font-weight: bold;
+	text-align: center;
+	float: left;
+}
+
+.nwTool .menu span.on, .nwTool .menu span.on:hover {
+	background: #fff7b5;
+	color: #e35101;
+}
+
+.nwTool .menu {
+	font-weight: bold;
+	line-height: 24px;
+	overflow: hidden;
+	height: 24px;
+}
+
+.rs_ser li {
+	width: 33%;
+}
+
+.rs_ser_e li {
+	width: 25%;
+}
+
+.rs_ser li:last-child a {
+	border-right: none;
+}
+
+.gallist {
+	width: 193px;
+	padding: 10px;
+	border: #ccc solid 1px;
+	overflow: hidden;
+	border-top: none;
+}
+
+.gallist li {
+	width: 50%;
+	float: left;
+}
+
+.gallist li a {
+	padding: 2px;
+	display: block;
+	float: left;
+}
+
+.gallist li a img {
+	width: 100%;
+}
+
+.yaInfo {
+	text-align: left;
+	padding: 10px;
+	overflow: hidden;
+	border-bottom-width: 1px;
+	border-bottom-style: dashed;
+	border-bottom-color: #c6c6c6;
+}
+
+.yaInfo>span {
+	float: left;
+}
+
+.ya_news .sstitle {
+	float: right;
+	padding: 0px;
+	margin: 0px;
+	border: none;
+	text-align: right;
+}
+
+.sclass {
+	padding: 0 5px;
+	color: #FFF;
+	text-align: center;
+	font-size: 14px;
+	float: left;
+}
+
+.cc_news strong span {
+	font-weight: bold;
+}

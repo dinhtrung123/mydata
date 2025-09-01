@@ -1,0 +1,681 @@
+[INFO  - 2024-05-12T16:32:06.642Z] GhostDriver - Main - running on port 2306
+[INFO  - 2024-05-12T16:32:07.022Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T16:32:07.022Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T16:32:07.023Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T16:32:07.023Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 2c317590-107d-11ef-8542-9f43ee2d855d
+[ERROR - 2024-05-12T16:32:13.813Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T16:32:13.813Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T16:32:13.813Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T16:32:13.814Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T16:32:13.957Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T16:32:13.957Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T16:32:13.957Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T16:32:13.957Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T16:32:13.970Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T16:32:13.971Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T16:32:14.117Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T16:32:14.118Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T16:32:21.228Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T16:32:21.228Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T16:32:21.491Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T16:32:21.491Z] Session [2c317590-107d-11ef-8542-9f43ee2d855d] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T16:37:07.128Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:42:07.138Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:47:07.138Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:52:07.139Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:57:07.139Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:02:07.140Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:07:07.141Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:12:07.150Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:17:07.160Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:22:07.172Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:27:07.183Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:32:07.202Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:37:07.208Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:42:07.234Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:47:07.238Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T16:34:01.871Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T16:34:01.871Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T16:34:01.872Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T16:34:01.886Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T16:34:01.886Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T16:34:02.028Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T16:34:02.028Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T16:34:03.731Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T16:34:03.731Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T16:34:03.872Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T16:34:03.872Z] Session [6eddc9c0-107d-11ef-9574-4b8facfe79fa] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T16:38:59.031Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:43:59.032Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:48:59.039Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:53:59.040Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T16:58:59.041Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:03:59.041Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:08:59.050Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:13:59.059Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:18:59.078Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:23:59.077Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:28:59.078Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:33:59.085Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:38:59.094Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:43:59.109Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T16:51:14.211Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T16:51:14.212Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T16:51:14.350Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T16:51:14.351Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T16:51:14.352Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T16:51:14.352Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T16:51:14.370Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T16:51:14.370Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T16:51:14.532Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T16:51:14.533Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T16:51:18.751Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T16:51:18.752Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T16:51:23.568Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T16:51:23.568Z] Session [d31b7de0-107f-11ef-9f8a-652385c9461d] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[ERROR - 2024-05-12T16:51:23.993Z] WebElementLocator - _handleLocateCommand - Element(s) NOT Found: GAVE UP. Search Stop Time: 1715532683932
+[INFO  - 2024-05-12T16:56:05.869Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:01:05.882Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:06:05.890Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:11:05.891Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:16:05.891Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:21:05.918Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:26:05.924Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:31:05.939Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:36:05.954Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:41:05.964Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:46:05.981Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:00:19.594Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:00:19.594Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:00:19.594Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:00:20.183Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:00:20.183Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:00:20.184Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:00:20.184Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:00:20.201Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:00:20.201Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:00:20.414Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:00:20.414Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:01:45.156Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:01:45.156Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:01:45.289Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:01:45.289Z] Session [0050dde0-1081-11ef-97df-fb4198a8a9f0] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T17:04:31.261Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:09:31.262Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:14:31.268Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:19:31.293Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:24:31.299Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:29:31.314Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:34:31.333Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:39:31.334Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:44:31.343Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+al15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:14:15.311Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:14:15.311Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:14:15.449Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:14:15.449Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:14:15.449Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:14:15.449Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:14:15.462Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:14:15.462Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:14:15.599Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:14:15.599Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:14:25.909Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:14:25.909Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:14:26.177Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:14:26.177Z] Session [272ab2b0-1081-11ef-95c5-3fa4fc41c3e9] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[ERROR - 2024-05-12T17:14:39.343Z] WebElementLocator - _handleLocateCommand - Element(s) NOT Found: GAVE UP. Search Stop Time: 1715534079292
+[INFO  - 2024-05-12T17:15:33.814Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:20:33.814Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:25:33.843Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+scriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:16:03.536Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:16:03.536Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:16:03.536Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 4fad91b0-1083-11ef-b68a-f725360e71b7
+[ERROR - 2024-05-12T17:16:11.035Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:16:11.035Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:16:11.036Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:16:11.036Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:16:11.146Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:16:11.146Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:16:11.146Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:16:11.147Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:16:11.158Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:16:11.158Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:16:11.275Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:16:11.275Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:16:20.490Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:16:20.490Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:16:20.674Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:16:20.674Z] Session [4fad91b0-1083-11ef-b68a-f725360e71b7] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[ERROR - 2024-05-12T17:16:48.458Z] WebElementLocator - _handleLocateCommand - Element(s) NOT Found: GAVE UP. Search Stop Time: 1715534208399
+[INFO  - 2024-05-12T17:21:03.006Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:26:03.006Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+ef-8aaf-0786054673cf] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:24:20.945Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:24:20.945Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:24:20.945Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 782801b0-1084-11ef-8aaf-0786054673cf
+[ERROR - 2024-05-12T17:24:36.168Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:24:36.169Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:24:36.169Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:24:36.169Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:24:36.278Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:24:36.278Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:24:36.278Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:24:36.278Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:24:36.291Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:24:36.291Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:24:36.419Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:24:36.419Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:24:39.271Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:24:39.272Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:24:46.469Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:24:46.469Z] Session [782801b0-1084-11ef-8aaf-0786054673cf] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T17:28:56.699Z] GhostDriver - Main - running on port 40931
+[INFO  - 2024-05-12T17:28:58.798Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:28:58.798Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:28:58.798Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:28:58.798Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 1dc50280-1085-11ef-8cf3-4b8225085101
+[ERROR - 2024-05-12T17:29:12.752Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:29:12.753Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:29:12.753Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:29:12.753Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:29:12.873Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:29:12.874Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:29:12.874Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:29:12.874Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:29:12.887Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:29:12.887Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:29:13.011Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:29:13.011Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:29:52.166Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:29:52.166Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:29:52.294Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:29:52.295Z] Session [1dc50280-1085-11ef-8cf3-4b8225085101] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T17:33:56.705Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:35:50.763Z] GhostDriver - Main - running on port 7550
+[INFO  - 2024-05-12T17:35:52.853Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:35:52.854Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:35:52.854Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:35:52.854Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 1490f100-1086-11ef-9cdb-b783e8d708b1
+[ERROR - 2024-05-12T17:36:02.182Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:36:02.182Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:36:02.182Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:36:02.182Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:36:02.289Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:36:02.289Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:36:02.290Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:36:02.290Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:36:02.302Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:36:02.302Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:36:02.428Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:36:02.428Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:36:07.097Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:36:07.098Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:36:08.066Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:36:08.066Z] Session [1490f100-1086-11ef-9cdb-b783e8d708b1] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T17:40:50.761Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:45:50.761Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+scriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:38:10.344Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:38:10.344Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:38:10.344Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 66846730-1086-11ef-9af7-9be5c208ddb2
+[ERROR - 2024-05-12T17:38:27.064Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:38:27.064Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:38:27.065Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:38:27.065Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:38:27.168Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:38:27.168Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:38:27.169Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:38:27.169Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:38:27.182Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:38:27.182Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:38:27.303Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:38:27.304Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:39:02.798Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:39:02.799Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:39:02.945Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:39:02.946Z] Session [66846730-1086-11ef-9af7-9be5c208ddb2] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-12T17:43:09.773Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-12T17:48:09.778Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+criptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:41:52.680Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:41:52.680Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:41:52.680Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: eb0a2f30-1086-11ef-a111-a54b81661116
+[ERROR - 2024-05-12T17:42:13.300Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:42:13.300Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:42:13.301Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:42:13.301Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:42:13.409Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:42:13.409Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:42:13.409Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:42:13.409Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:42:13.424Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:42:13.424Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:42:13.552Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:42:13.552Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:42:43.122Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:42:43.122Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:42:43.299Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:42:43.299Z] Session [eb0a2f30-1086-11ef-a111-a54b81661116] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[ERROR - 2024-05-12T17:43:12.335Z] WebElementLocator - _handleLocateCommand - Element(s) NOT Found: GAVE UP. Search Stop Time: 1715535792269
+[INFO  - 2024-05-12T17:46:52.022Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+ef-a233-f1f1c276d0af] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-12T17:45:09.734Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.customHeaders:  - {}
+[INFO  - 2024-05-12T17:45:09.734Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-12T17:45:09.734Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 607d52b0-1087-11ef-a233-f1f1c276d0af
+[ERROR - 2024-05-12T17:45:17.441Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-12T17:45:17.442Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=kWjPupLEr_K1IqdTJwEBXQSmvQLzjNz5CmntgjTCwNU1:1)
+[ERROR - 2024-05-12T17:45:17.443Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-12T17:45:17.443Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-12T17:45:17.553Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-12T17:45:17.553Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-12T17:45:17.554Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-12T17:45:17.554Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-12T17:45:17.567Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-12T17:45:17.567Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-12T17:45:17.688Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-12T17:45:17.688Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-12T17:45:18.605Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-12T17:45:18.605Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-12T17:45:18.909Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-12T17:45:18.910Z] Session [607d52b0-1087-11ef-a233-f1f1c276d0af] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-13T16:03:42.690Z] GhostDriver - Main - running on port 8040
+[INFO  - 2024-05-13T16:03:43.148Z] Session [5f04ab70-1142-11ef-9eb1-a761833d077c] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-13T16:03:43.148Z] Session [5f04ab70-1142-11ef-9eb1-a761833d077c] - page.customHeaders:  - {}
+[INFO  - 2024-05-13T16:03:43.149Z] Session [5f04ab70-1142-11ef-9eb1-a761833d077c] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-13T16:03:43.149Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 5f04ab70-1142-11ef-9eb1-a761833d077c
+[INFO  - 2024-05-13T16:06:12.817Z] GhostDriver - Main - running on port 13647
+[INFO  - 2024-05-13T16:06:13.392Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-13T16:06:13.392Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.customHeaders:  - {}
+[INFO  - 2024-05-13T16:06:13.392Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-13T16:06:13.392Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: b89215b0-1142-11ef-a6c8-4b21f9e95608
+[ERROR - 2024-05-13T16:06:20.846Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-13T16:06:20.846Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=8KL4Dylbe5YczvrNC0yD4UeSu0TgBmb6WTHiU6phK4s1:1)
+[ERROR - 2024-05-13T16:06:20.847Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-13T16:06:20.847Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-13T16:06:21.241Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-13T16:06:21.241Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-13T16:06:21.241Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-13T16:06:21.241Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-13T16:06:21.253Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-13T16:06:21.253Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:284)
+[ERROR - 2024-05-13T16:06:21.396Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-13T16:06:21.397Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1401)
+[ERROR - 2024-05-13T16:06:37.771Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-13T16:06:37.771Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1507)
+[ERROR - 2024-05-13T16:06:38.141Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-13T16:06:38.141Z] Session [b89215b0-1142-11ef-a6c8-4b21f9e95608] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-14T16:01:15.312Z] GhostDriver - Main - running on port 48667
+[INFO  - 2024-05-14T16:01:17.422Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-14T16:01:17.422Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.customHeaders:  - {}
+[INFO  - 2024-05-14T16:01:17.422Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-14T16:01:17.422Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 32923e80-120b-11ef-94c2-9db51141e2a4
+[ERROR - 2024-05-14T16:02:03.247Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-14T16:02:03.248Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=8KL4Dylbe5YczvrNC0yD4UeSu0TgBmb6WTHiU6phK4s1:1)
+[ERROR - 2024-05-14T16:02:03.248Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-14T16:02:03.248Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-14T16:02:03.429Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-14T16:02:03.429Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-14T16:02:03.430Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-14T16:02:03.430Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-14T16:02:03.443Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-14T16:02:03.444Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-14T16:02:03.582Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-14T16:02:03.582Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-14T16:02:05.307Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-14T16:02:05.308Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-14T16:02:05.894Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-14T16:02:05.895Z] Session [32923e80-120b-11ef-94c2-9db51141e2a4] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-14T16:06:15.573Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:11:15.581Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:16:15.582Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:21:15.588Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:26:15.588Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:31:15.590Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:36:15.603Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:41:15.603Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-14T16:08:16.732Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 2c800670-120c-11ef-bb9b-9d9a340d5ff8
+[ERROR - 2024-05-14T16:08:28.511Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-14T16:08:28.512Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=8KL4Dylbe5YczvrNC0yD4UeSu0TgBmb6WTHiU6phK4s1:1)
+[ERROR - 2024-05-14T16:08:28.512Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-14T16:08:28.512Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-14T16:08:28.628Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-14T16:08:28.628Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-14T16:08:28.629Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-14T16:08:28.629Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-14T16:08:28.642Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-14T16:08:28.642Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-14T16:08:28.772Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-14T16:08:28.773Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-14T16:08:29.495Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-14T16:08:29.496Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-14T16:08:32.783Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-14T16:08:32.784Z] Session [2c800670-120c-11ef-bb9b-9d9a340d5ff8] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-14T16:13:16.596Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:18:16.607Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:23:16.608Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:28:16.614Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:33:16.614Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T16:38:16.615Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-14T17:25:06.016Z] GhostDriver - Main - running on port 31921
+[INFO  - 2024-05-14T17:25:06.532Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-14T17:25:06.532Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.customHeaders:  - {}
+[INFO  - 2024-05-14T17:25:06.532Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-14T17:25:06.532Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: e827aef0-1216-11ef-aa37-752e53d05f52
+[ERROR - 2024-05-14T17:27:11.344Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-14T17:27:11.344Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=8KL4Dylbe5YczvrNC0yD4UeSu0TgBmb6WTHiU6phK4s1:1)
+[ERROR - 2024-05-14T17:27:11.345Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-14T17:27:11.345Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-14T17:27:11.458Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-14T17:27:11.458Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-14T17:27:11.458Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-14T17:27:11.458Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-14T17:27:11.626Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: ToLocalTime
+[ERROR - 2024-05-14T17:27:11.626Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-14T17:27:11.755Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-14T17:27:11.755Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-14T17:27:14.540Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-14T17:27:14.541Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-14T17:27:22.348Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-14T17:27:22.348Z] Session [e827aef0-1216-11ef-aa37-752e53d05f52] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-15T15:31:42.119Z] GhostDriver - Main - running on port 9352
+[INFO  - 2024-05-15T15:31:42.509Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-15T15:31:42.509Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.customHeaders:  - {}
+[INFO  - 2024-05-15T15:31:42.510Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-15T15:31:42.510Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 3b0dea80-12d0-11ef-bf70-7300b86157fb
+[ERROR - 2024-05-15T15:31:49.435Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-15T15:31:49.435Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=gtbY3G502GvstTvhf_-u7WbeQLjcMsF5agE-Qb2mF9Y1:1)
+[ERROR - 2024-05-15T15:31:49.436Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-15T15:31:49.436Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-15T15:31:49.767Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-15T15:31:49.767Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-15T15:31:49.767Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-15T15:31:49.767Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-15T15:31:49.781Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: timeToText
+[ERROR - 2024-05-15T15:31:49.781Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-15T15:31:49.932Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-15T15:31:49.933Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-15T15:32:18.146Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-15T15:32:18.146Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-15T15:33:11.073Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-15T15:33:11.073Z] Session [3b0dea80-12d0-11ef-bf70-7300b86157fb] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-15T15:36:42.383Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T15:41:42.384Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T15:46:42.385Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T15:51:42.385Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T15:56:42.385Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:01:42.385Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:06:42.385Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:11:42.403Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:16:42.422Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:21:42.423Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:26:42.423Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:31:42.429Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-15T16:03:32.656Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: ad9710a0-12d4-11ef-b8ca-43202704a023
+[ERROR - 2024-05-15T16:03:47.495Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-15T16:03:47.495Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=gtbY3G502GvstTvhf_-u7WbeQLjcMsF5agE-Qb2mF9Y1:1)
+[ERROR - 2024-05-15T16:03:47.496Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-15T16:03:47.496Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-15T16:03:47.625Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-15T16:03:47.625Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-15T16:03:47.626Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-15T16:03:47.626Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-15T16:03:47.639Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: timeToText
+[ERROR - 2024-05-15T16:03:47.639Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-15T16:03:47.775Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-15T16:03:47.775Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-15T16:03:51.234Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-15T16:03:51.234Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-15T16:03:55.775Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-15T16:03:55.776Z] Session [ad9710a0-12d4-11ef-b8ca-43202704a023] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[ERROR - 2024-05-15T16:06:51.885Z] WebElementLocator - _handleLocateCommand - Element(s) NOT Found: GAVE UP. Search Stop Time: 1715789211864
+[INFO  - 2024-05-15T16:08:32.407Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:13:32.429Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:18:32.429Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:23:32.430Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:28:32.431Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:33:32.431Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-15T16:11:55.494Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: d94d98d0-12d5-11ef-b591-7340da127c34
+[ERROR - 2024-05-15T16:12:00.023Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-15T16:12:00.023Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=gtbY3G502GvstTvhf_-u7WbeQLjcMsF5agE-Qb2mF9Y1:1)
+[ERROR - 2024-05-15T16:12:00.024Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-15T16:12:00.024Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-15T16:12:00.146Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-15T16:12:00.146Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-15T16:12:00.147Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-15T16:12:00.147Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-15T16:12:00.159Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: timeToText
+[ERROR - 2024-05-15T16:12:00.159Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-15T16:12:00.297Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-15T16:12:00.297Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-15T16:12:00.311Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-15T16:12:00.311Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-15T16:12:01.595Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-15T16:12:01.595Z] Session [d94d98d0-12d5-11ef-b591-7340da127c34] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-15T16:16:55.403Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:21:55.424Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:26:55.427Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:31:55.431Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+8.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-15T16:18:46.970Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.customHeaders:  - {}
+[INFO  - 2024-05-15T16:18:46.971Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-15T16:18:46.971Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e
+[ERROR - 2024-05-15T16:18:58.909Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-15T16:18:58.909Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=gtbY3G502GvstTvhf_-u7WbeQLjcMsF5agE-Qb2mF9Y1:1)
+[ERROR - 2024-05-15T16:18:58.910Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-15T16:18:58.910Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-15T16:18:59.049Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-15T16:18:59.049Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-15T16:18:59.049Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-15T16:18:59.050Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-15T16:18:59.062Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: timeToText
+[ERROR - 2024-05-15T16:18:59.062Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-15T16:18:59.195Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-15T16:18:59.196Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-15T16:19:01.336Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-15T16:19:01.337Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-15T16:19:01.428Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-15T16:19:01.428Z] Session [ce8f64e0-12d6-11ef-b4af-73ed1ff4d57e] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-15T16:23:46.703Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:28:46.703Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:33:46.717Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:35:47.955Z] GhostDriver - Main - running on port 3129
+[INFO  - 2024-05-15T16:35:48.350Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.settings - {"XSSAuditingEnabled":false,"javascriptCanCloseWindows":true,"javascriptCanOpenWindows":true,"javascriptEnabled":true,"loadImages":true,"localToRemoteUrlAccessEnabled":false,"userAgent":"Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/538.1 (KHTML, like Gecko) PhantomJS/2.1.1 Safari/538.1","webSecurityEnabled":true}
+[INFO  - 2024-05-15T16:35:48.350Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.customHeaders:  - {}
+[INFO  - 2024-05-15T16:35:48.351Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - Session.negotiatedCapabilities - {"browserName":"phantomjs","version":"2.1.1","driverName":"ghostdriver","driverVersion":"1.2.0","platform":"windows-10-32bit","javascriptEnabled":true,"takesScreenshot":true,"handlesAlerts":false,"databaseEnabled":false,"locationContextEnabled":false,"applicationCacheEnabled":false,"browserConnectionEnabled":false,"cssSelectorsEnabled":true,"webStorageEnabled":false,"rotatable":false,"acceptSslCerts":false,"nativeEvents":true,"proxy":{"proxyType":"direct"}}
+[INFO  - 2024-05-15T16:35:48.351Z] SessionManagerReqHand - _postNewSessionCommand - New Session Created: 2f5aae90-12d9-11ef-a292-5571787eabe1
+[ERROR - 2024-05-15T16:35:49.622Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: getQueryVariable
+[ERROR - 2024-05-15T16:35:49.623Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  initLocation (https://live1.nowgoal15.com/scripts/webgao?v=gtbY3G502GvstTvhf_-u7WbeQLjcMsF5agE-Qb2mF9Y1:1)
+[ERROR - 2024-05-15T16:35:49.623Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: GetLocalTime
+[ERROR - 2024-05-15T16:35:49.623Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:79)
+[ERROR - 2024-05-15T16:35:49.760Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: TypeError: HTMLDivElement is not a constructor (evaluating 'returnTop()')
+[ERROR - 2024-05-15T16:35:49.761Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:229)
+[ERROR - 2024-05-15T16:35:49.762Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: countFavMatch
+[ERROR - 2024-05-15T16:35:49.762Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:245)
+[ERROR - 2024-05-15T16:35:49.774Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: timeToText
+[ERROR - 2024-05-15T16:35:49.774Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:290)
+[ERROR - 2024-05-15T16:35:49.915Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: formatDate
+[ERROR - 2024-05-15T16:35:49.915Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1407)
+[ERROR - 2024-05-15T16:35:51.564Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: SyncDarkCheck
+[ERROR - 2024-05-15T16:35:51.564Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  global code (https://live1.nowgoal15.com/match/live-2569475:1513)
+[ERROR - 2024-05-15T16:35:51.869Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - msg: ReferenceError: Can't find variable: loadCnzz
+[ERROR - 2024-05-15T16:35:51.869Z] Session [2f5aae90-12d9-11ef-a292-5571787eabe1] - page.onError - stack:
+  (anonymous function) (https://live1.nowgoal15.com/match/live-2569475:99)
+[INFO  - 2024-05-15T16:40:47.971Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:45:47.977Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:50:47.990Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T16:55:48.001Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T17:00:48.001Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T17:05:48.008Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
+[INFO  - 2024-05-15T17:10:48.007Z] SessionManagerReqHand - _cleanupWindowlessSessions - Asynchronous Sessions clean-up phase starting NOW
